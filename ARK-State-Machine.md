@@ -1,6 +1,3 @@
-**ARK State Machine**
-
-
 
 **States:**
 
