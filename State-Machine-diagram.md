@@ -1,0 +1,1 @@
+![State Machine diagram](https://github.com/ash-anand/ARK_State_Diagram/raw/master/Diagram.jpg)
